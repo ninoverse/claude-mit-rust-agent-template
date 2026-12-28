@@ -20,18 +20,18 @@ dotenvy = "0.15.7"
 # Default features without `resolve-http` and its TLS backend: tool schemas
 # are validated as the agent holds them, so nothing is fetched over HTTP, and
 # the feature would bring in reqwest and rustls for nothing.
-jsonschema = { version = "0.58.2", default-features = false, features = ["resolve-file", "idna"] }
-chrono = "0.4.45"
-async-trait = "0.1.92"
-tokio = { version = "1.53.1", features = ["full"] }
+jsonschema = { version = "0.68.0", default-features = false, features = ["resolve-file", "idna"] }
+chrono = "0.4.46"
+async-trait = "0.1.95"
+tokio = { version = "1.55.1", features = ["full"] }
 axum = "0.8.9"
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.151"
-anyhow = "1.0.104"
-thiserror = "2.0.21"
-tracing = "0.1.44"
-tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
-clap = { version = "4.6.7", features = ["derive"] }
+serde_json = "1.0.157"
+anyhow = "1.0.105"
+thiserror = "2.0.27"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+clap = { version = "4.6.10", features = ["derive"] }
 
 # Enforced in every build and in rust-analyzer, not just when someone remembers
 # `-D warnings`. Crates opt in with `[lints] workspace = true` in their manifest.
